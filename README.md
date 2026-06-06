@@ -142,7 +142,7 @@ All three VL53L1X sensors and the LCD share the same I2C bus (SDA/SCL). Continuo
 
 | Name | Index |
 |---|---|
-| W.M.N. Kumara *(Firmware & Electronics)* | 19TEE0353 |
+| W.M.N. Kumara | 19TEE0353 |
 | B.L.S. Lakshan | 19TEE0356 |
 | O.K.D.R. Nadeepa | 19TEE0366 |
 | K.H.L. Nisansala | 19TEE0370 |
